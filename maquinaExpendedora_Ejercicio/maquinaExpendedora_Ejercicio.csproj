@@ -100,7 +100,7 @@
     <Content Include="Imagenes\Imagen11.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="Imagenes\Imagen12.png">
+    <Content Include="Imagenes\Imagen12.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Content Include="Imagenes\Imagen13.jpg">

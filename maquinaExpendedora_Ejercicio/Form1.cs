@@ -60,7 +60,7 @@ namespace maquinaExpendedora_Ejercicio
             bproducto10.Image = imagen10;
             bproducto10.BackgroundImageLayout = ImageLayout.Stretch;
 
-            Image imagen11 = Image.FromFile(@"Imagenes\Imagen12.png");
+            Image imagen11 = Image.FromFile(@"Imagenes\Imagen12.jpg");
             bproducto11.Image = imagen11;
             bproducto11.BackgroundImageLayout = ImageLayout.Zoom;
 

@@ -151,9 +151,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 125)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 125;
                         }
                         else
                         {
@@ -173,9 +173,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 150)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 150;
                         }
                         else
                         {
@@ -195,9 +195,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 175)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 175;
                         }
                         else
                         {
@@ -217,9 +217,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 200)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 200;
                         }
                         else
                         {
@@ -239,9 +239,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 225)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 225;
                         }
                         else
                         {
@@ -261,9 +261,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 250)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 250;
                         }
                         else
                         {
@@ -283,9 +283,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 275)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 275;
                         }
                         else
                         {
@@ -305,9 +305,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 300)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 300;
                         }
                         else
                         {
@@ -327,9 +327,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 325)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 325;
                         }
                         else
                         {
@@ -349,9 +349,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 350)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 350;
                         }
                         else
                         {
@@ -371,9 +371,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 375)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 375;
                         }
                         else
                         {
@@ -393,9 +393,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 400)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 400;
                         }
                         else
                         {
@@ -415,9 +415,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 425)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 425;
                         }
                         else
                         {
@@ -437,9 +437,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 450)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 450;
                         }
                         else
                         {
@@ -459,9 +459,9 @@ namespace maquinaExpendedora_Ejercicio
                     {
                         float.TryParse(precio, out float pago);
 
-                        if (pago >= 100)
+                        if (pago >= 475)
                         {
-                            vuelto = pago - 100;
+                            vuelto = pago - 475;
                         }
                         else
                         {
@@ -483,7 +483,6 @@ namespace maquinaExpendedora_Ejercicio
             }
             return $"{respuesta} vuelto: {vuelto}";
         }
-
         public void enconlar00()
         {
             cola[0,0].Enqueue(1);
@@ -491,10 +490,84 @@ namespace maquinaExpendedora_Ejercicio
         }
         public void enconlar01()
         {
-            cola[0,1].Enqueue(1);
-            MessageBox.Show($"Producto 1: {cola[0, 1].Count()}");
+            cola[0,1].Enqueue(2);
+            MessageBox.Show($"Producto 2: {cola[0, 1].Count()}");
         }
 
+        public void enconlar02()
+        {
+            cola[0, 2].Enqueue(3);
+            MessageBox.Show($"Producto 3: {cola[0, 3].Count()}");
+        }
+
+        public void enconlar03()
+        {
+            cola[0, 3].Enqueue(4);
+            MessageBox.Show($"Producto 4: {cola[0, 3].Count()}");
+        }
+        public void enconlar04()
+        {
+            cola[1, 0].Enqueue(5);
+            MessageBox.Show($"Producto 5: {cola[1, 0].Count()}");
+        }
+        public void enconlar05()
+        {
+            cola[1, 1].Enqueue(6);
+            MessageBox.Show($"Producto 6: {cola[1, 1].Count()}");
+        }
+
+        public void enconlar06()
+        {
+            cola[1, 2].Enqueue(7);
+            MessageBox.Show($"Producto 7: {cola[1, 2].Count()}");
+        }
+
+        public void enconlar07()
+        {
+            cola[1, 3].Enqueue(8);
+            MessageBox.Show($"Producto 8: {cola[1, 3].Count()}");
+        }
+
+        public void enconlar08()
+        {
+            cola[2, 0].Enqueue(9);
+            MessageBox.Show($"Producto 9: {cola[2, 0].Count()}");
+        }
+        public void enconlar09()
+        {
+            cola[2, 1].Enqueue(10);
+            MessageBox.Show($"Producto 10: {cola[2, 1].Count()}");
+        }
+        public void enconlar10()
+        {
+            cola[2, 2].Enqueue(11);
+            MessageBox.Show($"Producto 11: {cola[2, 2].Count()}");
+        }
+        public void enconlar11()
+        {
+            cola[2, 3].Enqueue(12);
+            MessageBox.Show($"Producto 12: {cola[2, 3].Count()}");
+        }
+        public void enconlar12()
+        {
+            cola[3, 0].Enqueue(13);
+            MessageBox.Show($"Producto 13: {cola[3, 0].Count()}");
+        }
+        public void enconlar13()
+        {
+            cola[3, 1].Enqueue(14);
+            MessageBox.Show($"Producto 14: {cola[3, 1].Count()}");
+        }
+        public void enconlar14()
+        {
+            cola[3, 2].Enqueue(15);
+            MessageBox.Show($"Producto 15: {cola[3, 2].Count()}");
+        }
+        public void enconlar15()
+        {
+            cola[3, 3].Enqueue(16);
+            MessageBox.Show($"Producto 16: {cola[3, 3].Count()}");
+        }
 
         public static string Reporte()
         {

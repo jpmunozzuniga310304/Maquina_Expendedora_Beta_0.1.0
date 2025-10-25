@@ -37,7 +37,7 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(37, 342);
+            this.button1.Location = new System.Drawing.Point(283, 221);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(184, 73);
             this.button1.TabIndex = 0;
@@ -48,7 +48,7 @@
             // label2
             // 
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(187, 79);
+            this.label2.Location = new System.Drawing.Point(178, 79);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(121, 13);
             this.label2.TabIndex = 8;
@@ -65,7 +65,7 @@
             // 
             // Tproducto
             // 
-            this.Tproducto.Location = new System.Drawing.Point(314, 76);
+            this.Tproducto.Location = new System.Drawing.Point(305, 76);
             this.Tproducto.Name = "Tproducto";
             this.Tproducto.Size = new System.Drawing.Size(145, 20);
             this.Tproducto.TabIndex = 7;
@@ -85,6 +85,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.LightGray;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.lcantidad);
             this.Controls.Add(this.Agregar);
